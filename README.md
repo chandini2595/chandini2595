@@ -16,9 +16,9 @@ I build production-minded AI systems: multi-agent workflows with tool calling an
 ## Featured projects
 
 - **[Enterprise Agentic AI Assistant](https://github.com/chandini2595/enterprise-agentic-ai-assistant)** — Multi-agent assistant for HR, Legal, and IT with PII masking, role-based access control, a mocked Workday connector (Workday offers no individual test accounts, so the portal and API responses are simulated with realistic data), FastAPI backend, chat UI, and a pytest suite.
-- **[A2AForge](https://github.com/chandini2595/A2AForge---Crafting-Intelligent-Cloud-Agents-with-A2A-and-MCP)** — Multi-agent system that manages cloud infrastructure from natural-language commands, built on Agent-to-Agent (A2A) communication and the Model Context Protocol (MCP), with a demo video.
+- **[A2AForge](https://github.com/chandini2595/A2AForge)** — Multi-agent system that manages cloud infrastructure from natural-language commands, built on Agent-to-Agent (A2A) communication and the Model Context Protocol (MCP), with a demo video.
 - **[SafeGuardAI](https://github.com/chandini2595/SafeGuardAI)** — TypeScript AI application with documented setup and deployment.
-- **[Personal Agent](https://github.com/chandini2595/personal-agent)** — Personal AI agent that automates everyday workflows, with architecture documentation and screenshots.
+- **[Personal Agent](https://github.com/chandini2595/personal-ai-agent)** — Personal AI agent that automates everyday workflows, with architecture documentation and screenshots.
 - **[Mimir](https://github.com/chandini2595/Mimir)** — Scalable, secure Retrieval-Augmented Generation (RAG) application.
 - **[FormIQ](https://github.com/chandini2595/FormIQ-Intelligent-Document-Parser)** — Intelligent document parser that extracts structured data from receipts.
 
