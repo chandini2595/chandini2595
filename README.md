@@ -8,8 +8,8 @@ I build production-minded AI systems: multi-agent workflows with tool calling an
 
 ## Experience highlights
 
-- **Adobe — Software Engineer Intern (2026):** Built a multi-agent RAG system over Workday, wiki, and internal documentation, with an orchestrator routing via MCP tool calling and LLM-as-judge evaluation against a golden dataset (correctness, citations, relevance, completeness). Designed least-privilege access, PII filtering, and human-in-the-loop approval for writes. Also automated threat modeling with AI agents, reducing manual effort by ~75%.
-- **Divinci AI — AI Engineer (part-time):** Python ETL pipelines extracting from Snowflake, transforming data, and loading into Azure Synapse; AWS storage, serverless, and microservices.
+- **Adobe — Software Engineer Intern (2026):** Automated the manual threat modeling process using AI agents, reducing manual effort by ~75%.
+- **Divinci AI — AI Engineer (part-time):** Built a multi-agent RAG system over Workday, wiki, and internal documentation, with an orchestrator routing via MCP tool calling and LLM-as-judge evaluation against a golden dataset (correctness, citations, relevance, completeness). Designed least-privilege access, PII filtering, and human-in-the-loop approval for writes. Also built Python ETL pipelines extracting from Snowflake, transforming data, and loading into Azure Synapse, with AWS storage, serverless, and microservices.
 - **Informatica — Senior Software Engineer (2022–2024):** ETL and data pipelines, real-time data processing with Kafka, and cloud data work across GCP and Azure.
 - **San Jose State University:** M.S. in Software Engineering (Dec 2026), GPA 3.8. Graduate Teaching Assistant for Applied Machine Learning.
 
